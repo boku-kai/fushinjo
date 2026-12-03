@@ -1,0 +1,416 @@
+{
+ "id": "w072",
+ "repo": "fushinjo",
+ "repository": "https://github.com/boku-kai/fushinjo",
+ "title": "風信帖",
+ "writer": "空海",
+ "script": "行書",
+ "era": "平安初期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Huushincho_1.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Huushincho_1.jpg",
+   "width": 4569,
+   "height": 2373,
+   "license": "Public domain",
+   "artist": "Hachiro Onoue",
+   "credit": "History of Japanese Calligraphy",
+   "description": "Huushincho, written by Kūkai, owned by Touji Temple, Kyoto.",
+   "date": "Published on December 22, 1934"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Huushincho_2.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Huushincho_2.jpg",
+   "width": 1380,
+   "height": 790,
+   "license": "Public domain",
+   "artist": "Hachiro Onoue",
+   "credit": "History of Japanese Calligraphy",
+   "description": "Huushincho, written by Kūkai, owned by Touji Temple, Kyoto.",
+   "date": "Published on December 22, 1934"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Huushincho_2nd.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Huushincho_2nd.JPG",
+   "width": 810,
+   "height": 730,
+   "license": "Public domain",
+   "artist": "SHINBI-SHOIN",
+   "credit": "Replica by SHINBI-SHOIN 3rd edition,ACE1939, Tokyo, Japan",
+   "description": "Huushincho, 2nd letter, written by Kūkai, owned by Touji Temple, Kyoto, Japan",
+   "date": "Published on November, 1939"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1139763",
+   "title": "弘法大師風信帖・灌頂記",
+   "year": 1944,
+   "source": "https://dl.ndl.go.jp/pid/1139763",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1139763/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1139763/images/004.jpg",
+     "thumb": "ndl/1139763/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000004",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      490,
+      365,
+      1370,
+      2045
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/005-1.jpg",
+     "thumb": "ndl/1139763/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000005",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      1945,
+      355,
+      1235,
+      2050
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/005-2.jpg",
+     "thumb": "ndl/1139763/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000005",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      695,
+      380,
+      970,
+      2020
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/006-1.jpg",
+     "thumb": "ndl/1139763/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000006",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      2150,
+      390,
+      800,
+      2000
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/006-2.jpg",
+     "thumb": "ndl/1139763/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000006",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      485,
+      385,
+      1365,
+      2015
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/007-1.jpg",
+     "thumb": "ndl/1139763/thumbs/007-1.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000007",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      1845,
+      390,
+      1330,
+      2040
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/007-2.jpg",
+     "thumb": "ndl/1139763/thumbs/007-2.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000007",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      500,
+      410,
+      1290,
+      2005
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/008-1.jpg",
+     "thumb": "ndl/1139763/thumbs/008-1.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000008",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      1860,
+      385,
+      1380,
+      2015
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/008-2.jpg",
+     "thumb": "ndl/1139763/thumbs/008-2.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000008",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      500,
+      330,
+      1150,
+      2085
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/009-1.jpg",
+     "thumb": "ndl/1139763/thumbs/009-1.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000009",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      1980,
+      530,
+      1140,
+      1750
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/009-2.jpg",
+     "thumb": "ndl/1139763/thumbs/009-2.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000009",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      680,
+      510,
+      825,
+      1760
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/017.jpg",
+     "thumb": "ndl/1139763/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000017",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      2050,
+      340,
+      1090,
+      2085
+     ]
+    },
+    {
+     "file": "ndl/1139763/images/018.jpg",
+     "thumb": "ndl/1139763/thumbs/018.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139763/R0000018",
+     "width": 3748,
+     "height": 2756,
+     "rect": [
+      2050,
+      340,
+      1090,
+      2085
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/8799216",
+   "title": "弘法大師風信帖・灌頂記",
+   "year": 1949,
+   "source": "https://dl.ndl.go.jp/pid/8799216",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/8799216/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/8799216/images/009.jpg",
+     "thumb": "ndl/8799216/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/8799216/R0000009",
+     "width": 4640,
+     "height": 5736,
+     "rect": [
+      334,
+      845,
+      3183,
+      4291
+     ]
+    },
+    {
+     "file": "ndl/8799216/images/010.jpg",
+     "thumb": "ndl/8799216/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/8799216/R0000010",
+     "width": 4640,
+     "height": 5736,
+     "rect": [
+      914,
+      771,
+      2979,
+      4444
+     ]
+    },
+    {
+     "file": "ndl/8799216/images/011.jpg",
+     "thumb": "ndl/8799216/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/8799216/R0000011",
+     "width": 4640,
+     "height": 5736,
+     "rect": [
+      1174,
+      794,
+      2408,
+      4444
+     ]
+    },
+    {
+     "file": "ndl/8799216/images/012.jpg",
+     "thumb": "ndl/8799216/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/8799216/R0000012",
+     "width": 4640,
+     "height": 5736,
+     "rect": [
+      673,
+      803,
+      1944,
+      4315
+     ]
+    },
+    {
+     "file": "ndl/8799216/images/013.jpg",
+     "thumb": "ndl/8799216/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/8799216/R0000013",
+     "width": 4640,
+     "height": 5736,
+     "rect": [
+      645,
+      840,
+      2932,
+      4347
+     ]
+    },
+    {
+     "file": "ndl/8799216/images/014.jpg",
+     "thumb": "ndl/8799216/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/8799216/R0000014",
+     "width": 4640,
+     "height": 5736,
+     "rect": [
+      650,
+      826,
+      3192,
+      4384
+     ]
+    },
+    {
+     "file": "ndl/8799216/images/015.jpg",
+     "thumb": "ndl/8799216/thumbs/015.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/8799216/R0000015",
+     "width": 4640,
+     "height": 5736,
+     "rect": [
+      302,
+      849,
+      3099,
+      4343
+     ]
+    },
+    {
+     "file": "ndl/8799216/images/016.jpg",
+     "thumb": "ndl/8799216/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/8799216/R0000016",
+     "width": 4640,
+     "height": 5736,
+     "rect": [
+      450,
+      757,
+      3433,
+      4444
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/016.jpg",
+     "thumb": "ndl/1017892/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000016",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      648,
+      392,
+      1208,
+      1680
+     ],
+     "rotate": -90
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 282,
+  "books": [
+   {
+    "book": "風信帖・灌頂記 (1944 年の複製)",
+    "year": "1944",
+    "source": "https://dl.ndl.go.jp/pid/1139763",
+    "holder": "国立国会図書館",
+    "count": 282,
+    "scripts": {
+     "行書": 282
+    }
+   }
+  ]
+ }
+}
